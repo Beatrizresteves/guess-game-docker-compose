@@ -12,3 +12,6 @@ db/*
 bin/
 *.lock
 
+.env
+node_modules/
+build/
